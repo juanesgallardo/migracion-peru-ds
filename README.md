@@ -59,11 +59,3 @@ cae después. Con tan pocos datos el error es alto; el forecast debe leerse
 como tendencia, no como cifra exacta. Próximo paso natural: incorporar
 variables macro (tipo de cambio, desempleo, PBI) como predictores.
 
-## Próximos pasos sugeridos
-
-- Extender con datos 2018-2025 (informe INEI 2026).
-- Modelo de series de tiempo con variables exógenas (SARIMAX).
-- Proyecto complementario de **Data Engineering**: pipeline ETL que
-  descargue y actualice estos datos automáticamente.
-- Proyecto de **Agente de IA**: chatbot que responda preguntas sobre
-  migración peruana usando este dataset como base de conocimiento (RAG).
